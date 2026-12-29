@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ApexLab — Racing Engineering Simulator
 
 ApexLab is an interactive, beginner-friendly browser-based racing engineering simulator featuring the fictional **Valkyrie Motorsport VX-26** open-wheel chassis and **Valmont International Circuit** (4.35 km). Users step into the role of a race engineer to explore aerodynamics, vehicle setup, live telemetry, and race strategy using one unified simulation model.
@@ -89,3 +90,6 @@ Because ApexLab is 100% client-side with `base: './'` configured in `vite.config
 
 - **Vercel / Netlify / Cloudflare Pages:** Connect the repository with build command `npm run build` and output directory `dist`.
 - **GitHub Pages / Static Web Server:** Upload the contents of `dist/` directly to your bucket, CDN, or `gh-pages` branch.
+=======
+# F1-racing-stimulator
+>>>>>>> 44d4207f9d4214b9e7421053e42816ddbccbf44a
